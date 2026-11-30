@@ -56,7 +56,7 @@
       <title>The Big Theorems</title>
       <xi:include href="greens-theorem.ptx" />
       <xi:include href="stokes-theorem.ptx" />
-      <!-- UNPOSTED <xi:include href="divergence-theorem.ptx" /> UNPOSTED -->
+      <xi:include href="divergence-theorem.ptx" />
     </chapter>
 
     <!-- Placeholder, in the book only while every real chapter is hidden;
